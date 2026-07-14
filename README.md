@@ -23,3 +23,11 @@ This repository contains my capstone project for the FlyRank AI Internship.
 - LICENSE
 - .gitignore
 - CLAUDE.md
+
+- ## Installation
+
+```bash
+git clone <repo-url>
+cd flyrank-capstone
+npm install
+```
